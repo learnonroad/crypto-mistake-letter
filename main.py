@@ -8,7 +8,7 @@ PARTS = [
 ENTRY = "".join(PARTS)
 
 
-def write_entry():
+def emit_entry():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
@@ -17,4 +17,4 @@ def write_entry():
 
 
 if __name__ == "__main__":
-    write_entry()
+    emit_entry()
